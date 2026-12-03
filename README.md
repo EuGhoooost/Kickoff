@@ -1,4 +1,4 @@
-# ⚽ Kickoff — Football Manager Mobile
+#  Kickoff — Football Manager Mobile
 
 > O jogo de gestão de futebol mobile-first que supera o Football Manager.
 
